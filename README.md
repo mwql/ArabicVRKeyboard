@@ -22,6 +22,10 @@ adb shell ime set com.mwq.arabicvrkeyboard.beta/com.mwq.questkeyboard.feedback.v
 
 To return to the original Meta keyboard, use the system input method picker or enable and select it through ADB.
 
+## Contact
+
+For feedback and bug reports, email [m@mwq-dev.top](mailto:m@mwq-dev.top).
+
 ## Development credit
 
 Created by ChatGPT with direction and feedback from the repository owner.
@@ -47,6 +51,10 @@ This is an independent, experimental beta. It is not affiliated with Meta. Compa
 
 إذا لم تظهر إعدادات الإدخال أو قائمة الاختيار، يمكن استخدام أوامر ADB المذكورة في التعليمات الإنجليزية أعلاه عبر SideQuest بعد الموافقة على الاتصال.
 
+### التواصل
+
+للملاحظات والإبلاغ عن الأخطاء، راسلنا على [m@mwq-dev.top](mailto:m@mwq-dev.top).
+
 ### التطوير
 
 تم إنشاء هذا المشروع بواسطة ChatGPT بتوجيه وملاحظات من صاحب المستودع.
@@ -54,5 +62,6 @@ This is an independent, experimental beta. It is not affiliated with Meta. Compa
 ### تنبيه وإخلاء مسؤولية
 
 هذه نسخة تجريبية مستقلة وغير تابعة لشركة Meta. قد لا تعمل كما هو متوقع على جميع أجهزة Quest أو إصدارات Horizon OS. قد يتغير حجم اللوحة أو وضعها الافتراضي بعد إعادة التشغيل. التطبيق مقدم كما هو دون ضمانات. التثبيت والاستخدام على مسؤوليتك الشخصية، ولا يتحمل المطور مسؤولية أي ضرر أو فقدان بيانات أو خلل بالجهاز ناتج عن استخدام التطبيق، في حدود ما يسمح به القانون.
+
 
 
