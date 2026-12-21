@@ -1,6 +1,6 @@
-# Arabic VR Keyboard for Meta Quest — Beta
+# Arabic Keyboard for Meta Quest 3 and Quest 3S — VR Beta
 
-A standalone Arabic 101 and English keyboard for Meta Quest, with built-in key click sounds and text selection.
+A standalone Arabic keyboard for Meta Quest 3 and Quest 3S, featuring the Arabic 101 layout, English language switching, built-in key click sounds, and text selection. The beta is intended for Horizon OS and can be sideloaded as an Android IME APK using SideQuest. Compatibility is still being tested.
 
 [Download the beta APK](./ArabicVRKeyboard-Public-Beta.apk)
 
@@ -28,7 +28,7 @@ This is an independent, experimental beta. It is not affiliated with Meta. Compa
 
 ## العربية
 
-لوحة مفاتيح عربية بتخطيط Arabic 101 وإنجليزية لنظارات Meta Quest، مع صوت ضغط مفاتيح مدمج.
+كيبورد عربي لنظارات ميتا كويست 3 وكويست 3S (Meta Quest 3 / Quest 3S)، بتخطيط Arabic 101 ودعم اللغة الإنجليزية وصوت ضغط مفاتيح مدمج. يمكن تثبيت لوحة المفاتيح العربية على Horizon OS باستخدام SideQuest. التوافق ما زال قيد الاختبار.
 
 [تحميل النسخة التجريبية](./ArabicVRKeyboard-Public-Beta.apk)
 
@@ -46,3 +46,4 @@ This is an independent, experimental beta. It is not affiliated with Meta. Compa
 ### تنبيه وإخلاء مسؤولية
 
 هذه نسخة تجريبية مستقلة وغير تابعة لشركة Meta. قد لا تعمل كما هو متوقع على جميع أجهزة Quest أو إصدارات Horizon OS. قد يتغير حجم اللوحة أو وضعها الافتراضي بعد إعادة التشغيل. التطبيق مقدم كما هو دون ضمانات. التثبيت والاستخدام على مسؤوليتك الشخصية، ولا يتحمل المطور مسؤولية أي ضرر أو فقدان بيانات أو خلل بالجهاز ناتج عن استخدام التطبيق، في حدود ما يسمح به القانون.
+
