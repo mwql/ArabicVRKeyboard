@@ -4,6 +4,10 @@ A standalone Arabic keyboard for Meta Quest 3 and Quest 3S, featuring the Arabic
 
 [Download the beta APK](./ArabicVRKeyboard-Public-Beta.apk)
 
+![Arabic VR Keyboard in a virtual environment](./Keyboard-Preview.png)
+
+*Illustrative VR preview of the keyboard UI.*
+
 ## Installation (English)
 
 1. Download the APK from this repository.
@@ -21,6 +25,14 @@ adb shell ime set com.mwq.arabicvrkeyboard.beta/com.mwq.questkeyboard.feedback.v
 ```
 
 To return to the original Meta keyboard, use the system input method picker or enable and select it through ADB.
+
+## Installation with ChatGPT
+
+You can also ask ChatGPT or Codex to guide you through installing and enabling the APK via SideQuest or ADB. Connect your Quest to your computer and approve the debugging connection when prompted. An agent with access to your computer may be able to perform the installation for you.
+
+## Design and sound
+
+I am actively working on improving the UI. The current design was an attempt to capture the feel of the Quest 3 keyboard while providing Arabic 101 support. During development, the original click sound was extracted from Quest 3 files. The public beta includes a newly generated click sound to avoid redistributing Meta's audio.
 
 ## Contact
 
@@ -51,6 +63,14 @@ This is an independent, experimental beta. It is not affiliated with Meta. Compa
 
 إذا لم تظهر إعدادات الإدخال أو قائمة الاختيار، يمكن استخدام أوامر ADB المذكورة في التعليمات الإنجليزية أعلاه عبر SideQuest بعد الموافقة على الاتصال.
 
+### التثبيت باستخدام ChatGPT
+
+يمكنك طلب مساعدة ChatGPT أو Codex لتثبيت ملف APK وتفعيل لوحة المفاتيح عبر SideQuest أو ADB. وصّل النظارة بالكمبيوتر ووافق على اتصال التصحيح عند ظهور الطلب. قد يتمكن وكيل لديه صلاحية الوصول إلى الكمبيوتر من تنفيذ خطوات التثبيت نيابة عنك.
+
+### التصميم والصوت
+
+أعمل حاليًا على تحسين واجهة لوحة المفاتيح. التصميم الحالي عبارة عن محاولة لتقديم تجربة مشابهة لكيبورد Quest 3 مع دعم العربية. خلال التطوير تم استخراج صوت الضغط الأصلي من ملفات Quest 3، وتحتوي النسخة العامة على صوت نقرة مولّد لتجنب إعادة توزيع صوت Meta.
+
 ### التواصل
 
 للملاحظات والإبلاغ عن الأخطاء، راسلنا على [m@mwq-dev.top](mailto:m@mwq-dev.top).
@@ -62,6 +82,7 @@ This is an independent, experimental beta. It is not affiliated with Meta. Compa
 ### تنبيه وإخلاء مسؤولية
 
 هذه نسخة تجريبية مستقلة وغير تابعة لشركة Meta. قد لا تعمل كما هو متوقع على جميع أجهزة Quest أو إصدارات Horizon OS. قد يتغير حجم اللوحة أو وضعها الافتراضي بعد إعادة التشغيل. التطبيق مقدم كما هو دون ضمانات. التثبيت والاستخدام على مسؤوليتك الشخصية، ولا يتحمل المطور مسؤولية أي ضرر أو فقدان بيانات أو خلل بالجهاز ناتج عن استخدام التطبيق، في حدود ما يسمح به القانون.
+
 
 
 
